@@ -1,6 +1,6 @@
-
+# NETCODE SAMPLE: BOSS ROOM
 ***
-
+![](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop/raw/main/Documentation/Images/Banner.png)
 1. [What is Unity?](#what-is-unity)
 2. [What is Netcode?](#what-is-netcode)
 3. [What is Unity Multiplayer Samples?](#what-is-unity-multiplayer-samples)
@@ -24,3 +24,7 @@ This repository by Unity is well structured and documented since its all purpose
 ![image](https://github.com/Oguzoz1/swe573-24SP/assets/96492946/364ab355-cc35-4dba-ba1c-35d166f9dac7)
 
 </a>
+
+### Documentation:
+This sample does not only provide a good example of Netcode but also providing proper architecture for the software.
+[Software Architecture](https://docs-multiplayer.unity3d.com/netcode/current/learn/bossroom/bossroom-architecture/index.html) is providing abstract information about how the classes and systems are put through diagrams and explanations in [multiplayer docs](https://docs-multiplayer.unity3d.com/). 
