@@ -19,6 +19,8 @@ Netcode is a multiplayer-solution for Unity to provide networking for developers
 This repository by Unity is well structured and documented since its all purpose is to serve as a tutorial project for developers to create a multiplayer experience for their own projects. 
 
 ### Screenshot from documentation:
-<a href="https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop?tab=readme-ov-file#readme-contents-and-quick-links" target="_blank">
+<a href="https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop?tab=readme-ov-file#readme-contents-and-quick-links" target="_blank"rel="noopener noreferrer">
 
 ![image](https://github.com/Oguzoz1/swe573-24SP/assets/96492946/364ab355-cc35-4dba-ba1c-35d166f9dac7)
+
+</a>
