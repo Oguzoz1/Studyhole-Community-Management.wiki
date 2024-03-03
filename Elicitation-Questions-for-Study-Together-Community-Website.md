@@ -1,32 +1,52 @@
-## Project: ##
-Community content management system (as a webiste) for people who want to study together and looking for communities related to their fields, age and (to make it comfortable) gender.
+### Requirements Questions:
+1. What is user?
+2. What does user do?
+3. What types of users are there?
+4. What is moderation?
+5. What ways to do moderation?
+6. What is there to create for users?
+7. What are the ways of creation such as for posts, communities and comments?
+8. What are the features for creation or edit work? (What buttons are there? or what pages?)
+9. What is community? 
+10. What is a way to create community?
+11. What are community types? (Private, Public)
+12. What is a private community? 
+13. What is a public community?
+14. What makes these community types different from each other?
+15. What is a post? 
+16. What is a way to create a post?
+17. What is identity for a user?
+18. What are the needs for types of users? (Moderation, community moderation, administration etc)
+19. What are the ways for registering for the users? or maybe this type of users?
+20. What is communication for users on this application?
+21. What are the ways of communication?
+22. What are the types of data needed to share in a post or community?
+23. What will be the way of creating a community specific post template for community creators and moderators?
+24. What is a user profile and what contents there should be in a user profile?
+25. What is a comment and what ways there are to comment?
+26. What are other options there could be for community interactions for mutual communication other than comments? Like Emoji?
+27. What is rewarding system and what rewarding system could be there for this project?
+28. What will be the website layout?
+29. What is a way to fight against malicious use?
+30. What will be the ways of reporting a user?
+31. What is a search and what is filtering within the search?
+32. What is a recommendaditon system? What ways to reccomend?
+33. Will there be profile picture in layout or just nicknames etc?
 
-### User Perspective: ###
-1. What features would you expect to have in a system like this?
-2. What kind of people do you seek to study together?
-3. Do age or gender matter for you while choosing a community/group to study together with?
-4. Are there any particular problems when you are looking for people to study?
-5. How do you decide on time when to study? Or are there any particular technique like Pomodoro you follow?
-6. Do you prefer to study together online or offline?
-7. Do study-pal's major or specialization matter for you?
-8. What is the pipeline or work-flow to find a group to study with and actually study together? 
-9. How often do you study together and be loyal to that group? 
-10. Do you seek out different group of people for different subjects?
-
-### Customer Perspective: ###
-1. What roles and administrative roles do you need? Such as (Admin: {Grand Admin ,Admin, Moderator, Community Moderator}
-2. What type of content do you want your users to put related to study together group?
-3. To-what extend do you have intention in number of sub-communities? Such as Engineers, Medicine, Art or more detailed as Computer Science, Mechanical Engineering or rather subject by subject like Physics, Math etc.
-4. Do you intend to provide a feature or constraints for communities to create a real-life place to study together?
-5. Do you intend to provide a feature for people to share or link their external social medias such as Discord so that they could held online meetings?
-6. Are there any requirements for user-interface to be according to your standards?
-7. Do you intend to have places on web-site for advertisement?
-8. Are there any privacy or security-related expectations?
-9. Are there any third-party that is required to be integrated within the website?
-
-### Technical Perspective: ###
-1. What kind of technologies will be used for this software? Such as a programming language, frameworks, database systems
-2. How should the traffic be handled? Through load-balancing? Or some other cloud architecture?
-3. How the website will be hosted? Such as through a private server, cloud or some service like Netlify?
-4. What methodologies do you intend to use while developing the software? Agile or waterfall (Scrum, incremental development, XP programming)
-5. What test scenerios do you intend to apply on the software for quality and performance check?
+### Raw Requirements:
+1. Moderator can create template for community posts. (Type of data to be used etc)
+2. User who wants to post can choose from the post templates. (What layout there will be for users for template selection?)
+3. Communities won't be deleted but archived. All data except malicious communities will be kept as readable but can not be writable. 
+4. Communities can be private and owners or moderators can invite users.
+5. If a community is private, no user can see existince of the community.
+6. There could be more than one ownership for a community
+7. A user can not leave their own community without transferring the ownership.
+8. Comments and posts are editable but they must have edit time stamp and a edit label.
+9. There should be some kind of upvote and downvote system for engagement.
+10. There will be user reporting system.
+11. There could be mulitple communities with same purpose.
+12. There won't be any sub-community ( community in a community )
+13. A user can folow other users.
+14. You see other users activities if you follow them (user feed)
+15. Communities must have unique names.
+16. One must register to see the content.
