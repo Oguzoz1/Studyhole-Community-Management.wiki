@@ -1,0 +1,10 @@
+## Welcome
+This repository is created for SWE573 class-related studies and assigments. 
+
+### Current Studies:
+1. [Usage of github issues, assign them and actively use labels.](https://github.com/Oguzoz1/swe573-ozuer/issues)
+2. [How to write wikis?](https://github.com/Oguzoz1/swe573-ozuer/wiki/Netcode-Repository-Wiki-Landing-Page)
+3. Project development for a community content management system software.
+4. [Requirements Elicitation and understanding requirements for the chosen software idea.](https://github.com/Oguzoz1/swe573-ozuer/wiki/Elicitation-Questions-for-Study-Together-Community-Website)
+5. Functional Requirements(Simple SRS statements)
+
