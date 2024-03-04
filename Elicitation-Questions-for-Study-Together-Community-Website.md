@@ -50,3 +50,7 @@
 14. You see other users activities if you follow them (user feed)
 15. Communities must have unique names.
 16. One must register to see the content.
+
+
+
+[**Functional Requirements** ](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements-and-Information-Flow-Chars-for-Scenerios-for-Study-Together-Community)
