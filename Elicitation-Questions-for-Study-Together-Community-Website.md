@@ -53,5 +53,5 @@
 
 
 ### Details:
-If you would like to see function requirements please click the link below:
+If you would like to see function requirements please click the following link:
 [**Functional Requirements** ](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements)
