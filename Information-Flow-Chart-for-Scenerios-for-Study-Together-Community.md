@@ -10,5 +10,6 @@ He feels like he needs to introduce himself since he is best boxer and known as 
 ![communitypage](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/d3032e5e-f13d-4bee-a4bc-dddc2ef9f9cf)
 ![Default Template](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/69e06251-93f2-45df-8b56-5a97dd497e8c)
 ![Introduction Template](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/3c3d4734-c387-470e-8702-8c3d38889d0f)
+Missing Part: Edit Post
 ![IntroductionPost](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/1c2378a6-e00d-4d92-bc1c-57f1c38cd609)
 
