@@ -6,5 +6,5 @@ This repository is created for SWE573 class-related studies and assigments.
 2. [How to write wikis? Example](https://github.com/Oguzoz1/swe573-ozuer/wiki/Wiki-Study:-Netcode-Repository-Wiki-Landing-Page)
 3. Project development for a community content management system software.
 4. [Requirements Elicitation and understanding requirements for the chosen software idea.](https://github.com/Oguzoz1/swe573-ozuer/wiki/Elicitation-Questions-for-Study-Together-Community-Website)
-5. [Functional Requirements(Simple SRS statements)](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements-and-Information-Flow-Chars-for-Scenerios-for-Study-Together-Community)
+5. [Functional Requirements(Simple SRS statements)](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements)
 
