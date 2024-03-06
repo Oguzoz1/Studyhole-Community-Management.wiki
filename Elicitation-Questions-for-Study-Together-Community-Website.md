@@ -52,5 +52,6 @@
 16. One must register to see the content.
 
 
-
-[**Functional Requirements** ](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements-and-Information-Flow-Chars-for-Scenerios-for-Study-Together-Community)
+### Details:
+If you would like to see function requirements please click the link below:
+[**Functional Requirements** ](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements)
