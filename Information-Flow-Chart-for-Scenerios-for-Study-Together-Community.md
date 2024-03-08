@@ -13,3 +13,19 @@ He feels like he needs to introduce himself since he is best boxer and known as 
 Missing Part: Edit Post
 ![IntroductionPost](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/1c2378a6-e00d-4d92-bc1c-57f1c38cd609)
 
+### Scenerio 2:
+### Alan Guth
+Alan as a proud scientist, decides to go and see what physics enthusiasts are doing in today's era and maybe share his knowledge to show the proper path of science, joins studyhole website. He checks some physics-related communities and think that those communities are led by biased immature people, who is only there to show off their physics knowledge. Therefore, decides to join studyhole and creates a new community related to his ideas of physics and how it should be taught. 
+
+He fills the first details of the community, presses create and then he creates a new post template at the page that comes after community creation. After he initialised his community, he remembers he forgot to upload an image, so he presses settings in his community page and updates the community image.
+
+![loginAdmn](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/b3d0e085-86b8-4357-b599-efb56388ecc3)
+![registerAdm](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/e3ee5632-916d-40e4-a711-43707e0231ce)
+![adminHome](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/eb979af2-6209-4541-8de1-30102e69c133)
+![CreateCommunity](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/1511499e-8f80-4bab-b65f-ad410275e1cb)
+![CreatePostTemplate](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/685818be-8750-4f61-8bf2-ef97a90ac3aa)
+![AdminCommunityPage](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/5c006964-4c08-4b98-b3d9-6be6bfb18706)
+![CommunitySetting](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/f22f2ee5-bfe4-49b1-be61-f2280be20d31)
+
+
+
