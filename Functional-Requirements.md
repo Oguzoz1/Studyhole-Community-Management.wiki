@@ -1,29 +1,71 @@
-### Functional Requirements ### 
-* The systemm shall have a concept of a user, representing individuals who interact with the platform.
-* Identity for a user shall be established through a unique username or email adress along with optional profile information.
-* A community shall be a group or forum within the system where users with shared interests can interact and share content.
-* The system shall allow users to create communities by providing a name, description, and privacy setting (e.g., public or private).
-* The system shall allow moderators to create templates for community posts, specifying the type of data to be included.
-* The system shall allow community creators and moderators to create custom post templates with predefined formats and fields.
-* A post shall be a piece of content created by a user within a community, containing text, media or links, which the post shaped by the community post template.
-* A user shall be able to choose from avaliable post templates when creating a post with a UI element that appears after clicking on post creation button.
-* When a community owner user deletes the community, the system shall archive the community instead of deleting them, ensuring all the data remains readable but not writable, except for malicious communities.
-* The system shall allow communities to be set as private, and users that are owners or moderators shall have the ability to invite users to join these private communities.
-*  If a community is private, no user shall be able to see its existence unless invited by the owner or moderator.
-*  If a community is public, it shall be visible to all users of the system, allowing anyone to join.
-*  There could be multiple owners for a community, allowing for shared ownership.
-*  A user shall not be able to leave their own community without transferring ownership to another member within the community.
-*  The system shall include an upvote and downvote system for user engagements on posts and comments. 
-*  The system shall let users to edit comments and posts, with each edit marked by a timestamp and an "edited" label.
-*  The system shall have a user reporting system to report inapporpriate content or behaviour. 
-*  The system shall allow communities with the same purpose to exist wtihin the system.
-*  The system shall not support sub-communities (communities within communities).
-*  A user shall have ability to follow other users within the system. 
-*  A user shall see activities of others users they follow in their user-feed-like system.
-*  Each community must have a unique name to distinguish it from others.
-*  Users must register an account to access and view the content within the system.
-*  The systemm shall support different types of users, including refuler users, moderators, administratiors, and community owners.
-*  Moderation shall be the process of overseeing and regulating user-generated content and behaviour within the system.
-*  The system shall provide various tools to moderations to ban users within the community, delete posts and comments.
-*  Users shall have profiles containing personal information, preferences, and activity history within their profile.
-*  The systemm shall provide forms, templates and interfaces for users to create posts, communities, and comments, with fields for contents, titles, and primitive data types.
+# Functional Requirements #
+This list is functional requirements for a web application called Studyhole. Studyhole is a content management software for anyone who is interested in studying, researching or simply discussing regarding to their studies. It allows people to create or join communities which their interests belong to.
+
+Requirements for Studyhole project has been set in a hierarchical order. Requirements are ordered from general to specific. System as the main group, sub-groups are rather sub-systems. All definitions or declarations are cross-used, which means that after defining what a "user" is, the word will be used across all requirements.
+
+Partially [EARS format](https://alistairmavin.com/ears/) is applied on these requirements
+## System -Functional- Requirements ##
+Generalised requirements for the system. Fundamentally capturing what the system is overall and describing general functions for sub-systems.
+1. The system shall have a concept of a user, representing individuals who interact with the platform.
+2. The system shall have a registering and login system for individuals who want to be a user.
+3. The system shall have a concept of a community, where users interact through creating a post, commenting on posts, giving positive and negative votes through up and down arrows.
+4. The system shall allow users to create communities by providing a name, description, and privacy setting (e.g., public or private).
+5. If an individual wants to view the content of the website, then they shall register as a user.
+6. The system shall provide forms, templates and interfaces when users intend to create posts, communities, and comments, with fields for contents, titles, and primitive data types.
+7. The system shall allow community creators and moderators to create custom post templates with predefined formats and fields.
+8. The system shall not support communities within communities.
+9. The system shall have a reporting system that is intended for users to report any other user to the system.
+10. The system shall have a search function to be used for searching users and communities.
+11. When any type of user searches another user, a new page shall list display names or used the display names.
+12. When any type of user searches a tag, a page shall list communities that have the tag.
+13. When any type of user searches a community by name, a new page shall list communities with that name or used the name within their name.
+
+## User Requirements ##
+1. Identity for a user shall be established through a unique username or email address along with optional profile information.
+2. When users open registration page, registration system shall have fields for email, display name and password.
+3. When an individual logins as a user, login system shall ask for email and password.
+4. The system shall support different types of users, that includes, regular users, community owners and moderator.
+5. Any type of user shall have ability to join any community and leave the communities they joined.
+6. Any type of user shall have ability to create a community.
+7. Any type of user shall have ability to create a post and send comments to posts within the community they joined.
+8. Any type of user shall have ability to follow other users within the system. 
+9. Any type of user shall see activities of other users within the system.
+10. Any type of user shall have a profile page containing personal/profile information and activity history.
+11. Personal/profile information in any user's profile page shall include profile picture, display name, stats (StuPoint, Number of posts and number of comments), field of study and a list of joined communities. 
+12. Any type of user shall have permission to change field of study and profile picture in their profile settings.
+13. Profile settings for any type of user shall be available in their profile page, bottom right of their personal information.
+14. When any type of user forgets their password, the system shall provide a button in login-page to send provided email to change password.
+15.The system shall have moderator permissions to allow moderator-type users(they become moderator-type after they are given moderator permissions) to regulate user-generated content through allowing moderator-type users to delete community posts, comments on posts and ban users from their respective communities.
+16. Moderator permissions shall allow permission owners to create templates for community posts.
+17. Community owners shall possess moderator permissions, choose users to give or remove moderator permissions, transfer ownership of the community and archive the community.
+18. When a community owner wants to archive the community, the system shall provide a button within community settings which exists in community home page as a button.
+19. When a community owners wants to grant moderator permissions to a user, community owner shall find the designated user from the member list within the community settings page.
+20. Moderator-type users shall possess moderator permissions to regulate user-generated content within their respective communities. 
+
+## Community/Post Requirements
+1. All communities shall have a unique name.
+2. A post shall be a piece of content created by any type of user within a community, containing text, media or links, which the post shaped by the community post template.
+3. A community post template shall be a created template other than default one, by users with moderator permissions, which shall have custom fields that can be added by the moderator permission owners. 
+4. The system shall allow communities with same purpose to exist.
+5. When a user wants to create a community with an existing community name, the system shall give a pop-up that warns the user that the name is already taken.
+6. When a user wants to create a post within their community, the system shall allow the user to choose from available post templates within a new page that appears after clicking create post button.
+7. When a community owner type of user deletes the community, the system shall archive the community, making the data readable by the author user but not writable. 
+8. When a user creates a community, the system shall have community privacy settings to have an option to set the community private or public in community creation section. 
+9. When a community is private, the system shall prevent non-member users to see the community on the website unless invited by the owner or moderator.
+10. When a community is public, the system shall allow any type of user to see the community.
+11. A community shall have ability to have multiple owners.
+12. While community owner type user is leaving their own community through leave community button in community home page, the system shall give an error pop-up that warns the owner to transfer the community ownership before leaving the community.
+13. When a user wants to vote a post or comment, user shall press up and down (respectively: like, dislike) arrow button attached to the post or comment. 
+14. When a user intends to edit their post or comment, user shall press "edit" button that is attached to their post or comment. 
+15. When a post or comment is edited, post or comment shall have a timestamp and edit mark, placed on the corner of the post or comment's graphical interface.
+16. When a user creates a community, the system shall open community creation page.
+17. Community creation page shall include must be filled fields for name, tags, community type (public vs private), community description, and a button to create the community.
+18. If community creation page has a missing field, then the system shall give a warning above the missing field stating that, it must be filled.
+19. When a user presses create post button in community home page, post creation page shall be presented with a default post template. 
+20. While a user creating a post, community post templates shall be presented through a dropdown menu right above the post GUI.
+21. When a user chooses a template from the dropdown menu while creating a community post, the system shall refresh the default template with the chosen one.
+22. While a moderation permission owned user creating a new community post template, must be filled fields of template name and description shall be filled by the user.
+23. While a moderation permission owned user creating a new community post, the system shall provide ability to add a custom field with a name and type.
+
+
+[Missing Req: Community Setting Page(Deletion and Adding of Templates, transferring ownership, changing name and description, banned users]
