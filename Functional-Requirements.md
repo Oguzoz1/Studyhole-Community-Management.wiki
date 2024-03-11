@@ -35,7 +35,7 @@ Generalised requirements for the system. Fundamentally capturing what the system
 12. Any type of user shall have permission to change field of study and profile picture in their profile settings.
 13. Profile settings for any type of user shall be available in their profile page, bottom right of their personal information.
 14. When any type of user forgets their password, the system shall provide a button in login-page to send provided email to change password.
-15.The system shall have moderator permissions to allow moderator-type users(they become moderator-type after they are given moderator permissions) to regulate user-generated content through allowing moderator-type users to delete community posts, comments on posts and ban users from their respective communities.
+15. The system shall have moderator permissions to allow moderator-type users(they become moderator-type after they are given moderator permissions) to regulate user-generated content through allowing moderator-type users to delete community posts, comments on posts and ban users from their respective communities.
 16. Moderator permissions shall allow permission owners to create templates for community posts.
 17. Community owners shall possess moderator permissions, choose users to give or remove moderator permissions, transfer ownership of the community and archive the community.
 18. When a community owner wants to archive the community, the system shall provide a button within community settings which exists in community home page as a button.
