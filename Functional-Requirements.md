@@ -6,10 +6,10 @@ Requirements for Studyhole project has been set in a hierarchical order. Require
 Partially [EARS format](https://alistairmavin.com/ears/) is applied on these requirements
 
 ### Table of content
-1. [System -Functional- Requirements]()
-2. [User Requirements]()
-3. [Community/Post Requirements]()
-4. [Glossary]()
+1. [System -Functional- Requirements](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements#system--functional--requirements)
+2. [User Requirements](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements#user-requirements)
+3. [Community/Post Requirements](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements#communitypost-requirements)
+4. [Glossary](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements#glossary)
 
 ## System -Functional- Requirements ##
 Generalised requirements for the system. Fundamentally capturing what the system is overall and describing general functions for sub-systems.
