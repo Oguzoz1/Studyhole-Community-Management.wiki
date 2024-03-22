@@ -1,14 +1,21 @@
 # Functional Requirements #
 This list is functional requirements for a web application called Studyhole. Studyhole is a content management software for anyone who is interested in studying, researching or simply discussing regarding to their studies. It allows people to create or join communities which their interests belong to.
 
-Requirements for Studyhole project has been set in a hierarchical order. Requirements are ordered from general to specific. System as the main group, sub-groups are rather sub-systems. All definitions or declarations are cross-used, which means that after defining what a "user" is, the word will be used across all requirements.
+Requirements for Studyhole project has been set in a hierarchical order. Requirements are ordered from general to specific. System as the main group, sub-groups are rather sub-systems. All definitions are listed in glossary
 
 Partially [EARS format](https://alistairmavin.com/ears/) is applied on these requirements
+
+### Table of content
+1. [System -Functional- Requirements]()
+2. [User Requirements]()
+3. [Community/Post Requirements]()
+4. [Glossary]()
+
 ## System -Functional- Requirements ##
 Generalised requirements for the system. Fundamentally capturing what the system is overall and describing general functions for sub-systems.
-1. The system shall have a concept of a user, representing individuals who interact with the platform.
+1. The system shall have users, representing individuals who interact with the platform.
 2. The system shall have a registering and login system for individuals who want to be a user.
-3. The system shall have a concept of a community, where users interact through creating a post, commenting on posts, giving positive and negative votes through up and down arrows.
+3. The system shall have communities, where users interact through creating a post, commenting on posts, giving positive and negative votes through up and down arrows.
 4. The system shall allow users to create communities by providing a name, description, and privacy setting (e.g., public or private).
 5. If an individual wants to view the content of the website, then they shall register as a user.
 6. The system shall provide forms, templates and interfaces when users intend to create posts, communities, and comments, with fields for contents, titles, and primitive data types.
@@ -57,7 +64,7 @@ Generalised requirements for the system. Fundamentally capturing what the system
 12. While community owner type user is leaving their own community through leave community button in community home page, the system shall give an error pop-up that warns the owner to transfer the community ownership before leaving the community.
 13. When a user wants to vote a post or comment, user shall press up and down (respectively: like, dislike) arrow button attached to the post or comment. 
 14. When a user intends to edit their post or comment, user shall press "edit" button that is attached to their post or comment. 
-15. When a post or comment is edited, post or comment shall have a timestamp and edit mark, placed on the corner of the post or comment's graphical interface.
+15. When a post or comment is edited, post or comment shall have a timestamp and edit mark.
 16. When a user creates a community, the system shall open community creation page.
 17. Community creation page shall include must be filled fields for name, tags, community type (public vs private), community description, and a button to create the community.
 18. If community creation page has a missing field, then the system shall give a warning above the missing field stating that, it must be filled.
@@ -66,6 +73,11 @@ Generalised requirements for the system. Fundamentally capturing what the system
 21. When a user chooses a template from the dropdown menu while creating a community post, the system shall refresh the default template with the chosen one.
 22. While a moderation permission owned user creating a new community post template, must be filled fields of template name and description shall be filled by the user.
 23. While a moderation permission owned user creating a new community post, the system shall provide ability to add a custom field with a name and type.
+24. Community shall have a community setting page. 
+25. Community setting page shall provide a section for moderator-permission owners to delete and add post templates.
+26. Community setting page shall provide a section for community owners to transfer community ownership to another user.
+27. Community setting page shall provide a section for community owners to change name and description of their communities.
+28. Community serring page shall provide a section for moderator-permission owners to ban or unban users in the community.
 
 # GLOSSARY
 
@@ -79,6 +91,4 @@ Generalised requirements for the system. Fundamentally capturing what the system
 | Downvote     | A negative vote given by a user to a post or comment on the Studyhole platform. Downvoting indicates that the user dislikes or disagrees with the content and can affect the visibility of the post or comment within the community. |
 | The System   | The Studyhole web application itself, encompassing all the functionality, features, and components that make up the Studyhole platform, including user registration, community creation, post creation, commenting, voting, and moderation tools. |
 | Moderator    | A type of user with special permissions on the Studyhole platform. Moderators have the authority to regulate user-generated content within their respective communities. This includes tasks such as deleting posts and comments, banning users, and creating post templates. Moderators help maintain community guidelines and ensure that discussions remain productive and respectful. |
-
-
-[Missing Req: Community Setting Page(Deletion and Adding of Templates, transferring ownership, changing name and description, banned users]
+| Banning      | The action of preventing a user from accessing or participating in certain features or functionalities of the Studyhole platform. Banning is typically carried out by moderators or administrators in response to violations of community guidelines or terms of service. |
