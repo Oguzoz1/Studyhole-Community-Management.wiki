@@ -67,5 +67,18 @@ Generalised requirements for the system. Fundamentally capturing what the system
 22. While a moderation permission owned user creating a new community post template, must be filled fields of template name and description shall be filled by the user.
 23. While a moderation permission owned user creating a new community post, the system shall provide ability to add a custom field with a name and type.
 
+# GLOSSARY
+
+
+| Term         | Definition                                                                                                                                                                                |
+|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| User         | An individual who interacts with the Studyhole platform. Users can register, log in, create communities, create posts, comment on posts, vote on posts and comments, and perform other actions within the system.                               |
+| Post         | A piece of content created by a user within a community on the Studyhole platform. Posts can contain text, media, or links and are typically related to the topic of the community they are posted in.                                                   |
+| Comment      | A response or reply to a post made by a user within a community on the Studyhole platform. Comments allow users to engage in discussions and provide additional context or feedback on posts.                                                          |
+| Upvote       | A positive vote given by a user to a post or comment on the Studyhole platform. Upvoting indicates that the user likes or agrees with the content and can help increase the visibility of the post or comment within the community.          |
+| Downvote     | A negative vote given by a user to a post or comment on the Studyhole platform. Downvoting indicates that the user dislikes or disagrees with the content and can affect the visibility of the post or comment within the community. |
+| The System   | The Studyhole web application itself, encompassing all the functionality, features, and components that make up the Studyhole platform, including user registration, community creation, post creation, commenting, voting, and moderation tools. |
+| Moderator    | A type of user with special permissions on the Studyhole platform. Moderators have the authority to regulate user-generated content within their respective communities. This includes tasks such as deleting posts and comments, banning users, and creating post templates. Moderators help maintain community guidelines and ensure that discussions remain productive and respectful. |
+
 
 [Missing Req: Community Setting Page(Deletion and Adding of Templates, transferring ownership, changing name and description, banned users]
