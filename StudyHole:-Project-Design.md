@@ -30,3 +30,7 @@ Tentative class diagrams of StudyHole. This might change during design process.
 
 ## Post Creation
 ![CD-PostCreate](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/98d0c267-69cd-4810-ae60-086f4e052937)
+
+# Tentative Plan
+![Initial-Planning](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/2ee44957-0932-4dee-ade5-842b8747491c)
+
