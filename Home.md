@@ -8,3 +8,4 @@ This repository is created for SWE573 class-related studies and assigments.
 4. [Requirements Elicitation and understanding requirements for the chosen software idea.](https://github.com/Oguzoz1/swe573-ozuer/wiki/Elicitation-Questions-for-Study-Together-Community-Website)
 5. [Functional Requirements(Simple SRS statements)](https://github.com/Oguzoz1/swe573-ozuer/wiki/Functional-Requirements)
 6. [Information Flow Chart and Mock Scenerio](https://github.com/Oguzoz1/swe573-ozuer/wiki/Information-Flow-Chart-for-Scenerios-for-Study-Together-Community)
+7. [Deliverables](https://github.com/Oguzoz1/swe573-ozuer/tree/main/deliverables)
