@@ -17,4 +17,4 @@ Deployment : [Studyhole](http://35.219.240.15:4200/)
 | User Role                                             | Username | Password |
 |-------------------------------------------------------|----------|----------|
 | Owner of Physics 101, applied for Special Math Lovers | ouz      | ouz      |
-| Owner of Special Math Lovers, member of Physics 101, Can review Application | irem     | irem     |
+| Owner of Special Math Lovers, member of Physics 101, should view applied members | irem     | irem     |
