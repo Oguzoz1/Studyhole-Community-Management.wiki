@@ -25,8 +25,7 @@ Tentative class diagrams of StudyHole. This might change during design process.
 ## Registration and Login
 ![image](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/13b1004b-ceae-418c-8bba-d5e1589be8f4)
 ## Community Creation
-![CD-COM](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/3f6c4fab-6cc2-4caa-86e9-f1e64fa9cfb4)
-
+![image](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/17398ff6-ec22-4df8-ace2-06f2b5438776)
 ## Post Creation
 ![CD-PostCreate](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/98d0c267-69cd-4810-ae60-086f4e052937)
 
