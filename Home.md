@@ -1,7 +1,7 @@
 ## Welcome
 This repository is created for SWE573 class-related studies and assigments. 
 
-### Current Studies and Assignments:
+### TABLE OF CONTENT FOR DELIVERABLES:
 1. [Usage of github issues, assign them and actively use labels.](https://github.com/Oguzoz1/swe573-ozuer/issues)
 2. [How to write wikis? Example](https://github.com/Oguzoz1/swe573-ozuer/wiki/Wiki-Study:-Netcode-Repository-Wiki-Landing-Page)
 3. [Project Designs](https://github.com/Oguzoz1/swe573-ozuer/wiki/StudyHole:-Project-Design)
