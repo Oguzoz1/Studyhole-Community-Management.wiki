@@ -22,9 +22,8 @@ Sequence diagrams are formed respectively in a way how a new user registers, log
 
 # Class Diagram
 Tentative class diagrams of StudyHole. This might change during design process. 
-## Registration
-![CD-Registration](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/9011b02c-c1eb-4011-8f6a-7680dbbbe113)
-
+## Registration and Login
+![image](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/13b1004b-ceae-418c-8bba-d5e1589be8f4)
 ## Community Creation
 ![CD-COM](https://github.com/Oguzoz1/swe573-ozuer/assets/96492946/3f6c4fab-6cc2-4caa-86e9-f1e64fa9cfb4)
 
